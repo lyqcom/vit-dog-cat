@@ -1,0 +1,26 @@
+# Python 3.10 / 3.11 推荐；如用 Python 3.13，请确保 torch >= 2.6
+# 第一步请先按官网命令单独安装与 CUDA 匹配的 torch / torchvision：
+#   https://pytorch.org/get-started/locally/
+# 例如 CUDA 12.1: pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+# 然后安装以下依赖：
+
+torch>=2.3.0
+torchvision>=0.18.0
+timm>=1.0.9
+Pillow>=10.2.0
+numpy>=1.24.0,<3
+scikit-learn>=1.4.0
+tqdm>=4.66.0
+
+# ONNX 部署
+onnx>=1.16.0
+onnxscript>=0.2.0
+onnxruntime>=1.18.0
+
+# API 服务
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+
+# 可选可视化界面
+gradio>=4.44.0
